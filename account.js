@@ -1,7 +1,7 @@
 // =======================================================
-// WEBSITE NAME (NICKNAME)
+// WEBSITE NAME (NICKNAME) EmamBoss Top up 
 // =======================================================
-var website_name = "YASIN";
+var website_name =EmamBoss Top up 
 
 // =======================================================
 // TELEGRAM CHANNEL LINK
@@ -14,7 +14,7 @@ var telegram_channel_link = "telegram channel link";
 var telegram_group_link = "telegram group link";
 
 // =======================================================
-// YOUTUBE CHANNEL LINK
+// YOUTUBE CHANNEL LINKhttps://youtube.com/@emamboss-2.0?si=Xiojt042TJyTIbKo
 // =======================================================
 var youtube_channel_link = "YouTube channel link";
 
